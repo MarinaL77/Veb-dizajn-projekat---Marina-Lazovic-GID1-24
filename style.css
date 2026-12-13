@@ -1,0 +1,441 @@
+
+.uvod{
+    background-color: black;
+    color: #ffffff;
+    width: 100%;
+    height: 500px;
+    align-content: center;
+    font-family: garamond;
+    text-align: center;
+    font-size: 100px;
+    padding: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    margin-top: 0;
+    position: sticky;
+
+
+}
+.uvod h1{
+    position: relative;
+    margin-top: 0;
+}
+html, body{
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    background-color: black;
+}
+.meni{
+    height: auto;
+    width: 100%;
+    margin: auto;
+    padding: 0;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    justify-content: space-evenly;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    border-bottom: 3px solid #1A4E5A;
+    
+
+
+}
+.meni ul{
+    text-decoration: none;
+    margin: auto;
+    padding: 10px;
+    font-family: helvetica;
+    font-size: 40px;
+    color: black;
+    
+    
+}
+.meni ul li{
+    text-align: center;
+    display: inline-block;
+    
+}
+.meni ul li:hover{
+    background-color: #1A4E5A;
+    
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: white;
+}
+.popust{
+    width: 100%;
+    height: 800px;
+    align-items: center;
+    border: 3px solid white;
+    border-top: 0px;
+    margin: auto;
+    padding: 20px;
+    gap: 30px;
+    background-color: #238095;
+    box-sizing: border-box; 
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    animation: popust 0.5s ease-in 1s forwards;
+}
+@keyframes popust {
+    from{opacity: 0; transform: translateX(-20px);}
+    to{opacity: 1; transform: translateX(0);}
+}
+   
+
+
+
+
+.popust h2{
+    flex-direction: column;
+}
+
+.popust img{
+    width: 320px;
+    height: auto;
+    gap: 30px;
+    
+    
+   
+}
+.popust h2{
+    font-style: bold;
+    font-family: helvetica;
+
+}
+
+.bonus{
+    width: 100%;
+    border: 3px solid white;
+    background-color: white;
+    font-size: 30px;
+    font-family: helvetica;
+    text-align: center;
+    border-radius: 70px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    position: relative;
+    
+    
+}
+
+@keyframes bonus {
+    0% {transform: scale(1);
+    }
+    50% {transform: scale(1.1);
+    }
+    100% {transform: scale(1);
+    }
+}
+.bonus:hover{
+    animation: bonus 0.5s ease-in-out forwards;
+    background-color: #E28CA6;
+    border: 3px solid #E28CA6;
+}
+
+.zimskakolekcija{
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    background-color: black;
+    padding: 5%;
+    color: #9EECF6;
+    text-align: center;
+    
+}
+.zimskakolekcija img{
+    max-width: 30%;
+    height: auto;
+    box-sizing: border-box;
+    display: inline-flexbox;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.zimskakolekcija h2{
+    font-size: 40px;
+    color: #9EECF6;
+    font-family: helvetica;
+    text-align: center;
+
+}
+.zimskakolekcija .tekst h2{
+    font-size: 100px;
+    float: right;
+    margin: 10px 0px 0px 0px;
+}
+
+.hvala{
+    color: white;
+    font-family: helvetica;
+    text-align: center;
+    font-size: 80px;
+
+}
+
+.prvi{
+    background-color: #9EECF6;
+    color: black;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    display: grid;
+    gap: 20px;
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+    
+}
+.prvi p{
+    font-size: 20px;
+    font-family: helvetica;
+    font-weight: thick;
+}
+.prvi h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+img{
+    width: 50%;
+    height: auto;
+    display: block;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    
+}
+.prvi button{
+    width: 30%;
+    height: auto;
+    display: block;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    border: none;
+    background-color: #1A4E5A;
+    font-size: 20px;
+    
+    
+}
+
+.prvi button:hover{
+    transform: translateY(-2px) scale(1.5);
+    background-color: #E28CA6;
+    cursor: pointer;
+    
+}
+.prvi button:active{
+    transform: translateY(1px) scale(2);
+}
+ 
+
+
+.prvi p{
+    text-align: center;
+    display: block;
+    flex-direction: column;
+   
+
+}
+
+.drugi{
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    align-items: center;
+    width: 100%;
+    height: auto;
+    display: grid;
+    gap: 20px;
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+    
+}
+.drugi p{
+    font-size: 20px;
+    font-family: helvetica;
+    font-weight: thick;
+}
+.drugi h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+.drugi button{
+    width: 30%;
+    height: auto;
+    display: block;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    border: none;
+    background-color: #E28CA6;
+    font-size: 20px;
+    
+    
+}
+
+.drugi button:hover{
+    transform: translateY(-2px) scale(1.5);
+    background-color:#FFFFFF;
+    color: #1A4E5A;
+    cursor: pointer;
+    
+}
+.drugi button:active{
+    transform: translateY(1px) scale(2);
+}
+ 
+.drugi p{
+    text-align: center;
+    display: block;
+    flex-direction: column;
+   
+
+}
+
+
+.treci{
+    background-color: #1A4E5A;
+    color:white;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    display: grid;
+    gap: 20px;
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+    
+}
+.treci p{
+    font-size: 20px;
+    font-family: helvetica;
+    font-weight: thick;
+}
+.treci h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+}
+.treci button{
+    width: 30%;
+    height: auto;
+    display: block;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    border: none;
+    background-color: #9EECF6;
+    font-size: 20px;
+}
+
+.treci button:hover{
+    transform: translateY(-2px) scale(1.5);
+    background-color:#000000;
+    color: #E28CA6;
+    cursor: pointer;
+    
+}
+.treci button:active{
+    transform: translateY(1px) scale(2);
+}
+ 
+
+
+.treci p{
+    text-align: center;
+    display: block;
+    flex-direction: column;
+}
+
+.kontakt{
+    background-color: #E28CA6;
+    width: 400px;
+    height: 400px;
+    justify-content: center;
+    display: flex;
+    margin: 20px;
+    box-sizing: border-box;
+    padding: 20px;
+    font-family: helvetica;
+    
+}
+.kontakt input,label{
+    
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.poruka{
+    width: 200px;
+    height: 150px;
+
+}
+
+@media screen and (max-width: 768px){
+    body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        min-width: 100%;
+        min-height: auto;
+        font-size: 12px;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+
+       
+    }
+    .uvod {
+        font-size: 30px;
+    }
+    .popust{
+        max-width: 100%;
+        justify-content: center;
+        flex-direction: column;
+        box-sizing: border-box;
+        display: flex;
+
+    }
+    .popust img{
+        height: 100%;
+        width: 100%;
+    }
+    .prvi, .drugi, .treci{
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .kontakt{
+        width: 80%;
+        height: 80%;
+        max-width: 200px;
+        
+    }
+    .kontakt input,label{
+        width: 70%;
+        height: 70%;
+        justify-content: center;
+        flex-direction: column;
+        max-width: 200px;
+    }
+}
